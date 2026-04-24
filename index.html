@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sleep Detector Web</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/face_mesh/face_mesh.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+</head>
+<body>
+
+<header class="hero">
+  <h1>AI Sleep Detector</h1>
+  <p>Real-time drowsiness detection using webcam eye tracking.</p>
+  <button id="startBtn">Start Detection</button>
+</header>
+
+<section class="camera-section">
+  <video class="input_video" autoplay playsinline></video>
+  <canvas class="output_canvas"></canvas>
+  <h2 id="status">Waiting to start...</h2>
+</section>
+
+<section class="info">
+  <h3>Features</h3>
+  <ul>
+    <li>Live webcam detection</li>
+    <li>Eye closure monitoring</li>
+    <li>Real-time alert system</li>
+    <li>Runs directly in browser</li>
+  </ul>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
