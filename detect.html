@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUCID AI Detector</title>
+
+<link rel="stylesheet" href="detect.css">
+
+<!-- MediaPipe -->
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/face_mesh/face_mesh.js"></script>
+</head>
+
+<body>
+
+<section class="detect-page">
+
+<div class="detect-grid"></div>
+<div class="detect-glow"></div>
+
+<!-- PREMIUM NAV -->
+<nav class="detect-nav">
+
+<a href="index.html" class="detect-logo">
+<span class="logo-dot"></span>
+LUCID AI
+</a>
+
+<a href="index.html" class="nav-home-btn">
+← Home
+</a>
+
+</nav>
+
+<!-- HEADER -->
+<div class="detect-head">
+<p class="detect-tag">LIVE DETECTION ENGINE</p>
+
+<h1>Real-Time Drowsiness Monitor</h1>
+
+<p class="detect-sub">
+AI powered fatigue detection using live webcam eye tracking and instant alert response.
+</p>
+</div>
+
+<!-- MAIN -->
+<div class="detect-shell">
+
+<!-- CAMERA -->
+<div class="camera-panel" id="cameraPanel">
+
+<div class="panel-top">
+<span class="live-dot"></span>
+Camera Feed
+</div>
+
+<video id="video" autoplay muted playsinline></video>
+<canvas id="canvas"></canvas>
+
+<div class="camera-status" id="camStatus">
+Waiting for camera access...
+</div>
+
+</div>
+
+<!-- STATUS -->
+<div class="status-panel" id="statusPanel">
+
+<div class="stat-card">
+<p>Status</p>
+<h3 id="status">Waiting</h3>
+</div>
+
+<div class="stat-card">
+<p>Alarm</p>
+<h3 id="alarm">Standby</h3>
+</div>
+
+<div class="stat-card">
+<p>Risk</p>
+<h3 id="risk">Low</h3>
+</div>
+
+<div class="stat-card">
+<p>System</p>
+<h3 id="system">Idle</h3>
+</div>
+
+<button id="startBtn" class="detect-btn">
+Start Detection
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<script src="detect.js"></script>
+
+</body>
+</html>
